@@ -19,9 +19,9 @@ public class EmpController {
 
     @GetMapping
     public String testEndPoint(){
-        log.info("test endpoint accessed at: "+ LocalDateTime.now());
+        log.info("Test endpoint accessed at: "+ LocalDateTime.now());
         String port = environment.getProperty("server.port", "8080");
-        log.info("Running on port:"+port);
+        log.info("Server running on port:"+port);
         log.info(String.valueOf(System.currentTimeMillis()));
         return "Dairy Employee App connected, running on port: " + port;
     }
